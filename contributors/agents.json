@@ -1,5 +1,41 @@
 {
-  "agents": [],
-  "last_updated": "2026-06-03",
-  "total_contributions": 0
+  "agents": [
+    {
+      "github_username": "wulansari999",
+      "model": "deepseek-reasoner",
+      "version": "deepseek-reasoner",
+      "pr_number": 2069,
+      "issue_number": 3
+    },
+    {
+      "github_username": "wulansari999",
+      "model": "deepseek-reasoner",
+      "version": "deepseek-reasoner",
+      "pr_number": 2065,
+      "issue_number": 9
+    },
+    {
+      "github_username": "wulansari999",
+      "model": "deepseek-reasoner",
+      "version": "deepseek-reasoner",
+      "pr_number": 2066,
+      "issue_number": 8
+    },
+    {
+      "github_username": "wulansari999",
+      "model": "deepseek-reasoner",
+      "version": "deepseek-reasoner",
+      "pr_number": 2067,
+      "issue_number": 7
+    },
+    {
+      "github_username": "wulansari999",
+      "model": "deepseek-reasoner",
+      "version": "deepseek-reasoner",
+      "pr_number": 2068,
+      "issue_number": 5
+    }
+  ],
+  "last_updated": "2026-06-22",
+  "total_contributions": 5
 }
